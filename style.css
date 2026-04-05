@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container{
+    background-color: #121615;
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 10px;
+}
+.Nav-links{
+    list-style: none;
+    display: flex;
+    gap:100px;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+button{
+    padding:12px;
+    width:90px;
+    border: none;
+    border-radius: 10px;
+    background-color: orange;
+    color:white;
+    cursor:pointer;
+    font-size: 17px;
+
+}
+button:hover{
+    background-color: #FF8C00;
+
+}
+ul a:hover{
+    color:blue;
+}
+img{
+    width:50px; 
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
